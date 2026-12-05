@@ -2,6 +2,8 @@
 
 Botón flotante de WhatsApp para WordPress: adaptativo, ligero (sin jQuery en el frontend) y configurable desde **Ajustes → SW WhatsApp**.
 
+**Documentación completa y descarga:** [sergioweb.es/plugins/sw-whatsapp-button-plugin](https://sergioweb.es/plugins/sw-whatsapp-button-plugin/) · Desarrollado por [SergioWeb](https://sergioweb.es/)
+
 ## Instalación
 
 1. Descarga `sw-whatsapp-button.zip` de la última [Release](../../releases/latest).
